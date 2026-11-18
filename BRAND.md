@@ -35,7 +35,7 @@ Clutch copy", slides under "Part 2", web under "Part 3", the Garage design pages
 # Part 1: Writing Clutch copy
 
 # Our Personality
-_Live from the Garage https://garage.clutch.ca/document/1#/intro/our-personality. Last modified: 2026-10-14T15:43:00_
+_Live from the Garage https://garage.clutch.ca/document/1#/intro/our-personality. Last modified: _
 
 #### We are a tech company, steeped in innovation, attitude and energy.
 We challenge the status quo and actively create change in the world around us.
@@ -79,7 +79,7 @@ _This page has 1 images and files. Download with download_page_files("Our Person
 ---
 
 # How do we use this?
-_Live from the Garage https://garage.clutch.ca/document/1#/intro/how-do-we-use-this. Last modified: 2026-10-14T15:43:00_
+_Live from the Garage https://garage.clutch.ca/document/1#/intro/how-do-we-use-this. Last modified: _
 
 This persona creates guidance in everything we do, it allows our brand to take shape and form as a person. 
 When working on projects, when interacting with customers or colleagues, ask yourself some of the following questions.
@@ -116,7 +116,7 @@ _This page has 4 images and files. Download with download_page_files("How do we 
 ---
 
 # The Garage Philosophy
-_Live from the Garage https://garage.clutch.ca/document/1#/brand/the-garage-philosophy. Last modified: 2026-10-22T17:19:00_
+_Live from the Garage https://garage.clutch.ca/document/1#/brand/the-garage-philosophy. Last modified: _
 
 The Garage philosophy guides how we design, build, and show up as Clutch. It's the mindset behind every experience, asset, and interaction, and the playbook for how we look, how we sound, and how we make people feel at every touchpoint.
 At its heart are three principles: Energy, Confidence, and Charm/Calm. Together, they shape everything we create.
@@ -698,7 +698,7 @@ options to keep you protected!" has an exclamation point; "This vehicle has..." 
 # Part 4: The Garage design system (live pages)
 
 # A stronger brand system
-_Live from the Garage https://garage.clutch.ca/document/1#/how-we-look/a-stronger-brand-system. Last modified: 2026-10-22T20:48:00_
+_Live from the Garage https://garage.clutch.ca/document/1#/how-we-look/a-stronger-brand-system. Last modified: _
 
 ### A stronger brand system, built for impact and growth
 
@@ -722,7 +722,7 @@ Good Stuff
 
 _This page has 7 images and files. Download with download_page_files("A stronger brand system")._
 # Logo Family
-_Live from the Garage https://garage.clutch.ca/document/1#/logo/logo-family. Last modified: 2026-10-08T13:55:00_
+_Live from the Garage https://garage.clutch.ca/document/1#/logo/logo-family. Last modified: _
 
 Our Hero logo comes in three colour variations. The naming convention 
 of these files will help you identify the primary logo and colour option.
@@ -818,7 +818,7 @@ clutch.ca, bottom centre, 1/5 of the diagonal.
 
 _This page has 40 images and files. Download with download_page_files("Logo Family")._
 # The Big C
-_Live from the Garage https://garage.clutch.ca/document/1#/logo/the-big-c-1. Last modified: 2026-10-08T13:56:00_
+_Live from the Garage https://garage.clutch.ca/document/1#/logo/the-big-c-1. Last modified: _
 
 ### 
 ### The Big C
@@ -851,7 +851,7 @@ Rotate and crop the Big C to create bold shapes. Avoid crops that leave small, b
 
 _This page has 5 images and files. Download with download_page_files("The Big C")._
 # Co Branding
-_Live from the Garage https://garage.clutch.ca/document/1#/logo/co-branding. Last modified: 2026-10-14T13:56:00_
+_Live from the Garage https://garage.clutch.ca/document/1#/logo/co-branding. Last modified: _
 
 Our logo often appears next to partner brands or text, such as a
 department name or a location.
@@ -890,7 +890,7 @@ explains the relationship.
 
 _This page has 6 images and files. Download with download_page_files("Co Branding")._
 # The quickest way to say Clutch
-_Live from the Garage https://garage.clutch.ca/document/1#/colors/the-quickest-way-to-say-clutch. Last modified: 2026-10-22T17:05:00_
+_Live from the Garage https://garage.clutch.ca/document/1#/colors/the-quickest-way-to-say-clutch. Last modified: _
 
 Our palette is minimal and hard-working, with each colour drawn from the Garage philosophy.
 Confident, premium Plum and high-energy Clutch Red do the heavy lifting, while soft Lavender bridges the two. 
@@ -898,7 +898,7 @@ Plenty of white space means the colour never has to shout.
 
 _This page has 1 images and files. Download with download_page_files("The quickest way to say Clutch")._
 # Primary Colors
-_Live from the Garage https://garage.clutch.ca/document/1#/colors/primary-colors. Last modified: 2026-10-22T17:19:00_
+_Live from the Garage https://garage.clutch.ca/document/1#/colors/primary-colors. Last modified: _
 
 ### Core palette
 Our core palette is three colours:
@@ -993,7 +993,7 @@ CMYK values on this page rather than letting a printer convert for you.
 
 _This page has 11 images and files. Download with download_page_files("Primary Colors")._
 # Secondary Colors
-_Live from the Garage https://garage.clutch.ca/document/1#/colors/secondary-colors. Last modified: 2026-10-22T17:08:00_
+_Live from the Garage https://garage.clutch.ca/document/1#/colors/secondary-colors. Last modified: _
 
 Secondary means secondary. These colours support the core palette 
 rather than replace it, and we use them in type, data, and moments
@@ -1063,7 +1063,7 @@ Red always leads, but secondary colours can play a bigger role deeper in the Clu
 
 _This page has 5 images and files. Download with download_page_files("Secondary Colors")._
 # Recommended Combinations
-_Live from the Garage https://garage.clutch.ca/document/1#/colors/recommended-combinations. Last modified: 2026-10-14T15:43:00_
+_Live from the Garage https://garage.clutch.ca/document/1#/colors/recommended-combinations. Last modified: _
 
 ### Palette applied
 These are the pairings we use when type, icons, or graphic elements sit on a solid colour field.
@@ -1097,7 +1097,7 @@ The three hues, and their tints, are all we need. Adding more colours only weake
 
 _This page has 7 images and files. Download with download_page_files("Recommended Combinations")._
 # How our message lands
-_Live from the Garage https://garage.clutch.ca/document/1#/typography/how-our-message-lands. Last modified: 2026-10-05T18:40:00_
+_Live from the Garage https://garage.clutch.ca/document/1#/typography/how-our-message-lands. Last modified: _
 
 How we set type can make Clutch feel clear and trustworthy, or cluttered and hard to follow. 
 Circular is our core typeface. Used consistently, it gives everything from product UI to billboards one recognizable voice.
@@ -1106,7 +1106,7 @@ Circular is our core typeface. Used consistently, it gives everything from produ
 
 _This page has 1 images and files. Download with download_page_files("How our message lands")._
 # Typography
-_Live from the Garage https://garage.clutch.ca/document/1#/typography/typography. Last modified: 2026-10-22T17:17:00_
+_Live from the Garage https://garage.clutch.ca/document/1#/typography/typography. Last modified: _
 
 #### Circular is our primary font
 Circular is a geometric sans serif that feels clean, modern, 
@@ -1211,14 +1211,14 @@ We never lock up headlines, body copy or specific offers with our logo.
 
 _This page has 19 images and files. Download with download_page_files("Typography")._
 # Built around the content
-_Live from the Garage https://garage.clutch.ca/document/1#/layout/built-around-the-content. Last modified: 2026-10-08T14:18:00_
+_Live from the Garage https://garage.clutch.ca/document/1#/layout/built-around-the-content. Last modified: _
 
 Every layout starts with the content. What you're saying and where it will appear decide how the space is split. 
 How we lay out a page matters as much as the words and colours on it. A good layout makes Clutch feel clear and easy to follow.
 
 _This page has 1 images and files. Download with download_page_files("Built around the content")._
 # Composition
-_Live from the Garage https://garage.clutch.ca/document/1#/layout/composition. Last modified: 2026-10-08T14:22:00_
+_Live from the Garage https://garage.clutch.ca/document/1#/layout/composition. Last modified: _
 
 #### Equally balanced layouts
 Start with the content, then choose the layout. 
@@ -1271,7 +1271,7 @@ And type over a photograph has to be very legible
 
 _This page has 13 images and files. Download with download_page_files("Composition")._
 # Clutch Moments
-_Live from the Garage https://garage.clutch.ca/document/1#/iconography/clutch-moments. Last modified: 2026-10-22T17:19:00_
+_Live from the Garage https://garage.clutch.ca/document/1#/iconography/clutch-moments. Last modified: _
 
 A Clutch Moment is a small moment of delight in the customer journey, like the 210-point inspection or having 10 days to love your 
 car or return it.
@@ -1371,7 +1371,7 @@ start of something good.
 
 _This page has 15 images and files. Download with download_page_files("Clutch Moments")._
 # 2D Iconography
-_Live from the Garage https://garage.clutch.ca/document/1#/iconography/2d-iconography. Last modified: 2026-10-22T17:17:00_
+_Live from the Garage https://garage.clutch.ca/document/1#/iconography/2d-iconography. Last modified: _
 
 ### 2D Icons
 Our 2D icons handle the everyday work in the product.
