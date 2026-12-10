@@ -940,7 +940,7 @@ When you go full red:
 Clutch Red 
 
 RGB: 255 / 70 / 76
-CMYK: 0 / 73 / 70 / 0 
+CMYK: 0 / 87 / 67 / 0 
 HEX: #FF464C
 Pantone: 032 C
 
